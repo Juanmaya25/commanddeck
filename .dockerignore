@@ -1,0 +1,11 @@
+node_modules
+dist
+coverage
+.git
+.github
+.claude
+dev.log
+*.local
+.DS_Store
+Thumbs.db
+README.md

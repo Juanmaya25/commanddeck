@@ -10,6 +10,8 @@ A live operations dashboard for a simulated specialty-coffee company (**Andina C
 
 **🔗 Live demo: [juanmaya25.github.io/commanddeck](https://juanmaya25.github.io/commanddeck)**
 
+![CommandDeck — live overview with KPIs, revenue trend, activity feed and AI copilot](docs/preview.jpg)
+
 > Press **Run** to start the live feed, change the clock speed (1× / 4× / 16×), and ask the copilot things like *“what needs reordering?”* or *“which region sells the most?”*.
 
 ---
